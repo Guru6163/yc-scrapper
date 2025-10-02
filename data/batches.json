@@ -1,0 +1,398 @@
+[
+  {
+    "id": "fall2025",
+    "name": "Fall 2025",
+    "year": 2025,
+    "season": "F",
+    "url": "https://www.ycombinator.com/batch/fall2025",
+    "companyCount": 45,
+    "scrapedAt": "2025-10-02T19:20:38.512Z"
+  },
+  {
+    "id": "summer2025",
+    "name": "Summer 2025",
+    "year": 2025,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2025",
+    "companyCount": 169,
+    "scrapedAt": "2025-09-22T08:21:37.159Z"
+  },
+  {
+    "id": "spring2025",
+    "name": "Spring 2025",
+    "year": 2025,
+    "season": "P",
+    "url": "https://www.ycombinator.com/batch/spring2025",
+    "companyCount": 144,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2025",
+    "name": "Winter 2025",
+    "year": 2025,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2025",
+    "companyCount": 166,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "fall2024",
+    "name": "Fall 2024",
+    "year": 2024,
+    "season": "F",
+    "url": "https://www.ycombinator.com/batch/fall2024",
+    "companyCount": 94,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2024",
+    "name": "Summer 2024",
+    "year": 2024,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2024",
+    "companyCount": 252,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "winter2024",
+    "name": "Winter 2024",
+    "year": 2024,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2024",
+    "companyCount": 251,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "summer2023",
+    "name": "Summer 2023",
+    "year": 2023,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2023",
+    "companyCount": 221,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "winter2023",
+    "name": "Winter 2023",
+    "year": 2023,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2023",
+    "companyCount": 275,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "summer2022",
+    "name": "Summer 2022",
+    "year": 2022,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2022",
+    "companyCount": 234,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "winter2022",
+    "name": "Winter 2022",
+    "year": 2022,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2022",
+    "companyCount": 400,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "summer2021",
+    "name": "Summer 2021",
+    "year": 2021,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2021",
+    "companyCount": 391,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "winter2021",
+    "name": "Winter 2021",
+    "year": 2021,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2021",
+    "companyCount": 336,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "summer2020",
+    "name": "Summer 2020",
+    "year": 2020,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2020",
+    "companyCount": 208,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "winter2020",
+    "name": "Winter 2020",
+    "year": 2020,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2020",
+    "companyCount": 228,
+    "scrapedAt": "2025-09-22T08:18:33.680Z"
+  },
+  {
+    "id": "summer2019",
+    "name": "Summer 2019",
+    "year": 2019,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2019",
+    "companyCount": 176,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2019",
+    "name": "Winter 2019",
+    "year": 2019,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2019",
+    "companyCount": 195,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2018",
+    "name": "Summer 2018",
+    "year": 2018,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2018",
+    "companyCount": 131,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2018",
+    "name": "Winter 2018",
+    "year": 2018,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2018",
+    "companyCount": 146,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2017",
+    "name": "Summer 2017",
+    "year": 2017,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2017",
+    "companyCount": 125,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2017",
+    "name": "Winter 2017",
+    "year": 2017,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2017",
+    "companyCount": 116,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2016",
+    "name": "Summer 2016",
+    "year": 2016,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2016",
+    "companyCount": 102,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2016",
+    "name": "Winter 2016",
+    "year": 2016,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2016",
+    "companyCount": 122,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2015",
+    "name": "Summer 2015",
+    "year": 2015,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2015",
+    "companyCount": 105,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2015",
+    "name": "Winter 2015",
+    "year": 2015,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2015",
+    "companyCount": 111,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2014",
+    "name": "Summer 2014",
+    "year": 2014,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2014",
+    "companyCount": 78,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2014",
+    "name": "Winter 2014",
+    "year": 2014,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2014",
+    "companyCount": 74,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2013",
+    "name": "Summer 2013",
+    "year": 2013,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2013",
+    "companyCount": 52,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2013",
+    "name": "Winter 2013",
+    "year": 2013,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2013",
+    "companyCount": 46,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2012",
+    "name": "Summer 2012",
+    "year": 2012,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2012",
+    "companyCount": 83,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2012",
+    "name": "Winter 2012",
+    "year": 2012,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2012",
+    "companyCount": 66,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "summer2011",
+    "name": "Summer 2011",
+    "year": 2011,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2011",
+    "companyCount": 60,
+    "scrapedAt": "2025-09-22T08:18:33.681Z"
+  },
+  {
+    "id": "winter2011",
+    "name": "Winter 2011",
+    "year": 2011,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2011",
+    "companyCount": 45,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "summer2010",
+    "name": "Summer 2010",
+    "year": 2010,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2010",
+    "companyCount": 36,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "winter2010",
+    "name": "Winter 2010",
+    "year": 2010,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2010",
+    "companyCount": 27,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "summer2009",
+    "name": "Summer 2009",
+    "year": 2009,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2009",
+    "companyCount": 26,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "winter2009",
+    "name": "Winter 2009",
+    "year": 2009,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2009",
+    "companyCount": 16,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "summer2008",
+    "name": "Summer 2008",
+    "year": 2008,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2008",
+    "companyCount": 22,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "winter2008",
+    "name": "Winter 2008",
+    "year": 2008,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2008",
+    "companyCount": 21,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "summer2007",
+    "name": "Summer 2007",
+    "year": 2007,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2007",
+    "companyCount": 19,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "winter2007",
+    "name": "Winter 2007",
+    "year": 2007,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2007",
+    "companyCount": 13,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "summer2006",
+    "name": "Summer 2006",
+    "year": 2006,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2006",
+    "companyCount": 11,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "winter2006",
+    "name": "Winter 2006",
+    "year": 2006,
+    "season": "W",
+    "url": "https://www.ycombinator.com/batch/winter2006",
+    "companyCount": 7,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  },
+  {
+    "id": "summer2005",
+    "name": "Summer 2005",
+    "year": 2005,
+    "season": "S",
+    "url": "https://www.ycombinator.com/batch/summer2005",
+    "companyCount": 8,
+    "scrapedAt": "2025-09-22T08:18:33.682Z"
+  }
+]
